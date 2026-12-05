@@ -2,7 +2,7 @@
 
 2021년부터 백엔드 개발과 운영을 담당해 왔습니다. 이엠캐스트에서 B2B 교육 플랫폼의 API를 개발하고, 데이터 처리와 운영 흐름을 개선하고 있습니다.
 
-[실무 경력](https://cyson21.github.io/experience/) · [이력서 PDF](https://cyson21.github.io/downloads/resume.pdf) · [포트폴리오](https://cyson21.github.io/portfolio/)
+[실무 경력](https://cyson21.github.io/experience/) · [이력서 PDF](https://cyson21.github.io/downloads/resume.pdf) · [포트폴리오](https://cyson21.github.io/work/)
 
 ## 대표 개인 프로젝트
 
