@@ -12,7 +12,7 @@
 
 - [보상 중복 지급 방지 코드](https://github.com/cyson21/member-event-consistency/blob/main/backend/src/main/java/com/example/consistency/reward/SqlRewardIssueRepository.java)
 - [보상 중복 지급 방지 테스트](https://github.com/cyson21/member-event-consistency/blob/main/backend/src/test/java/com/example/consistency/integration/FirstLoginRewardDbConcurrencyIT.java) · [동시 포인트 차감 테스트](https://github.com/cyson21/member-event-consistency/blob/main/backend/src/test/java/com/example/consistency/integration/PointSpendDbConcurrencyIT.java)
-- [실행 방법](https://github.com/cyson21/member-event-consistency#실행)
+- [실행 방법](https://github.com/cyson21/member-event-consistency#로컬에서-실행하기)
 
 ### [StockRush](https://github.com/cyson21/stockrush)
 
