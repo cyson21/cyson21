@@ -2,6 +2,8 @@
 
 2021년부터 백엔드 개발과 운영을 담당해 왔습니다. B2B 교육 플랫폼의 API 개발과 데이터 처리·운영 개선을 경험했습니다.
 
+[포트폴리오](https://backend-work-7m4q9x2p.chanyang-son.chatgpt.site/) · [경력](https://backend-work-7m4q9x2p.chanyang-son.chatgpt.site/experience/) · [이력서 PDF](https://backend-work-7m4q9x2p.chanyang-son.chatgpt.site/downloads/resume.pdf) · [실무 사례](https://backend-work-7m4q9x2p.chanyang-son.chatgpt.site/work/) · [개인 프로젝트](https://backend-work-7m4q9x2p.chanyang-son.chatgpt.site/projects/)
+
 ## 대표 개인 프로젝트
 
 ### [Member Event Consistency](https://github.com/cyson21/member-event-consistency)
